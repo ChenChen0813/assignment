@@ -1,0 +1,10 @@
+# 构建输出
+build/
+target/
+*.class
+*.jar
+
+# IDE 配置
+.idea/
+.vscode/
+*.iml
